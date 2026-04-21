@@ -1,0 +1,16 @@
+# R session detritus
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp*
+.Rproj.user/
+*.Rproj
+
+# Output
+*.log
+*.pdf
+*.html
+
+# OS
+.DS_Store
+Thumbs.db

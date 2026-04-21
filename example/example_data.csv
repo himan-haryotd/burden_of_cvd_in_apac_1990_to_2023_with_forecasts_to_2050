@@ -1,0 +1,321 @@
+location_std,sdi_category,year,disease,measure,age,sex,value,lower,upper,total_pop
+Japan,High SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,2787.8,2502.0,3073.5,87500000
+Japan,High SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,2062.0,1861.3,2262.7,125000000
+Japan,High SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,165.7,138.5,192.9,87500000
+Japan,High SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,114.3,104.7,123.8,125000000
+Japan,High SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,112516,101617,123415,87500000
+Japan,High SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,163442,142924,183959,125000000
+Japan,High SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,4464,3839,5089,87500000
+Japan,High SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,6209,5405,7013,125000000
+Japan,High SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,2416.2,2039.4,2793.0,87500000
+Japan,High SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,1883.9,1741.4,2026.4,125000000
+Japan,High SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,145.5,129.6,161.3,87500000
+Japan,High SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,97.3,88.5,106.2,125000000
+Japan,High SDI,1990,Stroke,DALYs,Age-standardized,Both,100910,92406,109414,87500000
+Japan,High SDI,2021,Stroke,DALYs,Age-standardized,Both,136463,124909,148018,125000000
+Japan,High SDI,1990,Stroke,Deaths,Age-standardized,Both,3818,3223,4412,87500000
+Japan,High SDI,2021,Stroke,Deaths,Age-standardized,Both,4957,4223,5690,125000000
+Japan,High SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,854.1,757.7,950.4,87500000
+Japan,High SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,705.9,614.0,797.8,125000000
+Japan,High SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,60.3,50.6,70.0,87500000
+Japan,High SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,40.6,35.2,46.0,125000000
+Japan,High SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,39641,35764,43517,87500000
+Japan,High SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,56039,50215,61864,125000000
+Japan,High SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,1561,1428,1694,87500000
+Japan,High SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,2199,1973,2425,125000000
+Japan,High SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,544.0,483.1,604.9,87500000
+Japan,High SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,401.1,362.6,439.6,125000000
+Japan,High SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,32.9,28.3,37.5,87500000
+Japan,High SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,27.6,23.8,31.3,125000000
+Japan,High SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,23624,21466,25782,87500000
+Japan,High SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,34811,30879,38742,125000000
+Japan,High SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,926,805,1047,87500000
+Japan,High SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,1229,1053,1406,125000000
+South Korea,High SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,2941.8,2653.8,3229.8,36400000
+South Korea,High SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,1929.9,1778.9,2080.8,52000000
+South Korea,High SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,164.1,148.3,179.9,36400000
+South Korea,High SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,128.0,106.3,149.6,52000000
+South Korea,High SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,117276,100794,133758,36400000
+South Korea,High SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,157549,139499,175598,52000000
+South Korea,High SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,4528,4069,4988,36400000
+South Korea,High SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,6000,5402,6598,52000000
+South Korea,High SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,2300.5,1993.4,2607.5,36400000
+South Korea,High SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,1742.0,1455.0,2029.1,52000000
+South Korea,High SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,137.7,113.6,161.8,36400000
+South Korea,High SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,107.2,93.7,120.7,52000000
+South Korea,High SDI,1990,Stroke,DALYs,Age-standardized,Both,97951,89531,106371,36400000
+South Korea,High SDI,2021,Stroke,DALYs,Age-standardized,Both,139285,120099,158471,52000000
+South Korea,High SDI,1990,Stroke,Deaths,Age-standardized,Both,3724,3421,4027,36400000
+South Korea,High SDI,2021,Stroke,Deaths,Age-standardized,Both,4983,4420,5547,52000000
+South Korea,High SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1043.1,863.6,1222.6,36400000
+South Korea,High SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,726.9,609.8,844.0,52000000
+South Korea,High SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,63.0,54.0,72.0,36400000
+South Korea,High SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,43.5,37.9,49.1,52000000
+South Korea,High SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,39512,36108,42916,36400000
+South Korea,High SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,60923,53705,68140,52000000
+South Korea,High SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,1333,1116,1550,36400000
+South Korea,High SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,2238,2011,2465,52000000
+South Korea,High SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,544.0,453.5,634.4,36400000
+South Korea,High SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,416.0,348.5,483.4,52000000
+South Korea,High SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,32.6,28.2,37.1,36400000
+South Korea,High SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,26.4,24.0,28.8,52000000
+South Korea,High SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,22861,19367,26356,36400000
+South Korea,High SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,30483,26580,34386,52000000
+South Korea,High SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,903,833,972,36400000
+South Korea,High SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,1235,1028,1443,52000000
+Australia,High SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,2999.7,2682.5,3317.0,18200000
+Australia,High SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,1944.5,1787.4,2101.6,26000000
+Australia,High SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,181.3,166.1,196.4,18200000
+Australia,High SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,113.1,99.1,127.1,26000000
+Australia,High SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,122472,103907,141037,18200000
+Australia,High SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,168288,153506,183070,26000000
+Australia,High SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,4053,3641,4464,18200000
+Australia,High SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,6235,5224,7247,26000000
+Australia,High SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,2313.9,2015.6,2612.2,18200000
+Australia,High SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,1796.3,1530.5,2062.2,26000000
+Australia,High SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,143.6,118.5,168.6,18200000
+Australia,High SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,109.3,94.0,124.6,26000000
+Australia,High SDI,1990,Stroke,DALYs,Age-standardized,Both,91286,83335,99237,18200000
+Australia,High SDI,2021,Stroke,DALYs,Age-standardized,Both,141287,127516,155058,26000000
+Australia,High SDI,1990,Stroke,Deaths,Age-standardized,Both,3545,3198,3893,18200000
+Australia,High SDI,2021,Stroke,Deaths,Age-standardized,Both,5546,5008,6084,26000000
+Australia,High SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1045.4,943.1,1147.7,18200000
+Australia,High SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,750.2,626.0,874.4,26000000
+Australia,High SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,59.1,53.2,64.9,18200000
+Australia,High SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,42.6,36.5,48.6,26000000
+Australia,High SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,40049,33299,46799,18200000
+Australia,High SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,58352,50643,66061,26000000
+Australia,High SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,1382,1167,1598,18200000
+Australia,High SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,2194,1987,2400,26000000
+Australia,High SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,586.1,517.3,654.8,18200000
+Australia,High SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,428.6,376.5,480.8,26000000
+Australia,High SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,33.0,27.3,38.7,18200000
+Australia,High SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,22.9,20.9,24.8,26000000
+Australia,High SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,21902,18372,25432,18200000
+Australia,High SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,33350,30019,36680,26000000
+Australia,High SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,882,778,985,18200000
+Australia,High SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,1298,1164,1431,26000000
+China,High-middle SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,4320.6,3805.1,4836.1,987000000
+China,High-middle SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,3562.6,2988.5,4136.6,1410000000
+China,High-middle SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,252.6,208.4,296.8,987000000
+China,High-middle SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,189.0,159.1,219.0,1410000000
+China,High-middle SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,194608,163496,225720,987000000
+China,High-middle SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,244473,222072,266874,1410000000
+China,High-middle SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,6420,5681,7159,987000000
+China,High-middle SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,9530,8759,10300,1410000000
+China,High-middle SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,3285.5,2952.0,3619.1,987000000
+China,High-middle SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,2992.3,2533.3,3451.4,1410000000
+China,High-middle SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,207.0,171.7,242.4,987000000
+China,High-middle SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,163.9,135.3,192.5,1410000000
+China,High-middle SDI,1990,Stroke,DALYs,Age-standardized,Both,137629,125176,150081,987000000
+China,High-middle SDI,2021,Stroke,DALYs,Age-standardized,Both,206693,185059,228328,1410000000
+China,High-middle SDI,1990,Stroke,Deaths,Age-standardized,Both,6017,5240,6795,987000000
+China,High-middle SDI,2021,Stroke,Deaths,Age-standardized,Both,7971,6777,9165,1410000000
+China,High-middle SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1605.8,1404.6,1806.9,987000000
+China,High-middle SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1146.1,962.4,1329.8,1410000000
+China,High-middle SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,96.1,88.1,104.0,987000000
+China,High-middle SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,73.6,66.7,80.5,1410000000
+China,High-middle SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,57452,51792,63112,987000000
+China,High-middle SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,83811,76520,91101,1410000000
+China,High-middle SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,2395,2073,2717,987000000
+China,High-middle SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,3245,2801,3690,1410000000
+China,High-middle SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,814.0,710.4,917.6,987000000
+China,High-middle SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,660.6,549.3,771.9,1410000000
+China,High-middle SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,52.5,47.3,57.6,987000000
+China,High-middle SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,40.9,36.2,45.6,1410000000
+China,High-middle SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,34302,30645,37959,987000000
+China,High-middle SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,48139,40909,55369,1410000000
+China,High-middle SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,1396,1152,1640,987000000
+China,High-middle SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,1946,1606,2286,1410000000
+Thailand,High-middle SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,4454.0,4001.8,4906.2,49000000
+Thailand,High-middle SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,3249.2,2702.3,3796.1,70000000
+Thailand,High-middle SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,275.8,244.9,306.7,49000000
+Thailand,High-middle SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,176.7,160.7,192.7,70000000
+Thailand,High-middle SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,181853,157090,206615,49000000
+Thailand,High-middle SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,233144,192642,273647,70000000
+Thailand,High-middle SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,6626,5588,7665,49000000
+Thailand,High-middle SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,9451,8459,10443,70000000
+Thailand,High-middle SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,3447.2,3142.4,3752.1,49000000
+Thailand,High-middle SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,2444.9,2233.3,2656.5,70000000
+Thailand,High-middle SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,228.8,205.5,252.2,49000000
+Thailand,High-middle SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,167.9,145.1,190.6,70000000
+Thailand,High-middle SDI,1990,Stroke,DALYs,Age-standardized,Both,147736,127286,168186,49000000
+Thailand,High-middle SDI,2021,Stroke,DALYs,Age-standardized,Both,205479,184643,226314,70000000
+Thailand,High-middle SDI,1990,Stroke,Deaths,Age-standardized,Both,5040,4236,5845,49000000
+Thailand,High-middle SDI,2021,Stroke,Deaths,Age-standardized,Both,8138,7453,8824,70000000
+Thailand,High-middle SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1458.0,1348.2,1567.9,49000000
+Thailand,High-middle SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1140.8,967.3,1314.4,70000000
+Thailand,High-middle SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,87.5,74.4,100.5,49000000
+Thailand,High-middle SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,64.5,56.1,72.9,70000000
+Thailand,High-middle SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,60866,55843,65889,49000000
+Thailand,High-middle SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,87768,73434,102101,70000000
+Thailand,High-middle SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,2448,2060,2836,49000000
+Thailand,High-middle SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,3206,2779,3634,70000000
+Thailand,High-middle SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,877.5,784.6,970.3,49000000
+Thailand,High-middle SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,653.4,545.7,761.1,70000000
+Thailand,High-middle SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,52.8,44.1,61.5,49000000
+Thailand,High-middle SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,34.4,31.1,37.7,70000000
+Thailand,High-middle SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,35002,29647,40358,49000000
+Thailand,High-middle SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,51164,42803,59525,70000000
+Thailand,High-middle SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,1253,1140,1366,49000000
+Thailand,High-middle SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,1973,1642,2305,70000000
+Vietnam,Middle SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,5886.9,4968.1,6805.7,68600000
+Vietnam,Middle SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,3588.9,3003.4,4174.4,98000000
+Vietnam,Middle SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,346.5,309.0,384.0,68600000
+Vietnam,Middle SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,240.5,200.1,280.9,98000000
+Vietnam,Middle SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,225793,190553,261034,68600000
+Vietnam,Middle SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,282951,254180,311721,98000000
+Vietnam,Middle SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,8359,7003,9715,68600000
+Vietnam,Middle SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,11599,9733,13465,98000000
+Vietnam,Middle SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,4662.8,4098.5,5227.2,68600000
+Vietnam,Middle SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,3708.4,3317.1,4099.7,98000000
+Vietnam,Middle SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,275.3,254.0,296.6,68600000
+Vietnam,Middle SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,194.9,176.5,213.3,98000000
+Vietnam,Middle SDI,1990,Stroke,DALYs,Age-standardized,Both,177163,146746,207580,68600000
+Vietnam,Middle SDI,2021,Stroke,DALYs,Age-standardized,Both,289027,259282,318771,98000000
+Vietnam,Middle SDI,1990,Stroke,Deaths,Age-standardized,Both,6841,5656,8025,68600000
+Vietnam,Middle SDI,2021,Stroke,Deaths,Age-standardized,Both,9698,8451,10945,98000000
+Vietnam,Middle SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1933.4,1600.8,2266.0,68600000
+Vietnam,Middle SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1387.1,1258.3,1515.9,98000000
+Vietnam,Middle SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,116.5,106.5,126.5,68600000
+Vietnam,Middle SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,82.4,72.6,92.1,98000000
+Vietnam,Middle SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,76116,65793,86439,68600000
+Vietnam,Middle SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,104673,91469,117877,98000000
+Vietnam,Middle SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,2766,2488,3044,68600000
+Vietnam,Middle SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,4336,3704,4969,98000000
+Vietnam,Middle SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,1203.1,1048.1,1358.1,68600000
+Vietnam,Middle SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,801.0,683.3,918.7,98000000
+Vietnam,Middle SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,63.9,56.8,71.0,68600000
+Vietnam,Middle SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,44.0,40.4,47.6,98000000
+Vietnam,Middle SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,42745,38197,47293,68600000
+Vietnam,Middle SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,60099,50495,69703,98000000
+Vietnam,Middle SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,1649,1475,1824,68600000
+Vietnam,Middle SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,2276,2013,2540,98000000
+Philippines,Middle SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,5215.1,4757.6,5672.7,80500000
+Philippines,Middle SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,4096.4,3616.9,4575.8,115000000
+Philippines,Middle SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,343.1,286.4,399.8,80500000
+Philippines,Middle SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,231.0,199.4,262.5,115000000
+Philippines,Middle SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,214413,198323,230503,80500000
+Philippines,Middle SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,331189,296847,365530,115000000
+Philippines,Middle SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,7817,6719,8915,80500000
+Philippines,Middle SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,12208,10725,13692,115000000
+Philippines,Middle SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,4441.3,3898.0,4984.5,80500000
+Philippines,Middle SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,3441.9,2873.6,4010.2,115000000
+Philippines,Middle SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,274.9,252.0,297.8,80500000
+Philippines,Middle SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,196.0,171.2,220.8,115000000
+Philippines,Middle SDI,1990,Stroke,DALYs,Age-standardized,Both,180301,152022,208580,80500000
+Philippines,Middle SDI,2021,Stroke,DALYs,Age-standardized,Both,256726,218188,295265,115000000
+Philippines,Middle SDI,1990,Stroke,Deaths,Age-standardized,Both,6948,6289,7608,80500000
+Philippines,Middle SDI,2021,Stroke,Deaths,Age-standardized,Both,9775,9018,10532,115000000
+Philippines,Middle SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1893.5,1590.6,2196.4,80500000
+Philippines,Middle SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1479.4,1357.7,1601.2,115000000
+Philippines,Middle SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,105.4,95.5,115.4,80500000
+Philippines,Middle SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,86.1,73.7,98.6,115000000
+Philippines,Middle SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,73701,63338,84064,80500000
+Philippines,Middle SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,109519,101245,117794,115000000
+Philippines,Middle SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,2911,2662,3160,80500000
+Philippines,Middle SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,3800,3353,4246,115000000
+Philippines,Middle SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,1141.0,996.4,1285.7,80500000
+Philippines,Middle SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,890.0,818.8,961.2,115000000
+Philippines,Middle SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,64.2,56.4,71.9,80500000
+Philippines,Middle SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,52.1,44.0,60.2,115000000
+Philippines,Middle SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,40533,35079,45986,80500000
+Philippines,Middle SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,54433,45179,63686,115000000
+Philippines,Middle SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,1751,1494,2009,80500000
+Philippines,Middle SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,2272,1987,2557,115000000
+Indonesia,Low-middle SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,6232.8,5206.1,7259.4,192500000
+Indonesia,Low-middle SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,4233.2,3600.9,4865.4,275000000
+Indonesia,Low-middle SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,345.4,310.9,379.8,192500000
+Indonesia,Low-middle SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,267.6,230.5,304.8,275000000
+Indonesia,Low-middle SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,246475,212542,280408,192500000
+Indonesia,Low-middle SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,328863,295168,362558,275000000
+Indonesia,Low-middle SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,9648,8662,10633,192500000
+Indonesia,Low-middle SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,13555,12105,15005,275000000
+Indonesia,Low-middle SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,5005.0,4513.8,5496.1,192500000
+Indonesia,Low-middle SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,3782.1,3236.0,4328.2,275000000
+Indonesia,Low-middle SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,303.7,268.6,338.9,192500000
+Indonesia,Low-middle SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,222.1,193.4,250.8,275000000
+Indonesia,Low-middle SDI,1990,Stroke,DALYs,Age-standardized,Both,202131,178479,225783,192500000
+Indonesia,Low-middle SDI,2021,Stroke,DALYs,Age-standardized,Both,302612,252535,352690,275000000
+Indonesia,Low-middle SDI,1990,Stroke,Deaths,Age-standardized,Both,7386,6200,8573,192500000
+Indonesia,Low-middle SDI,2021,Stroke,Deaths,Age-standardized,Both,10866,9219,12512,275000000
+Indonesia,Low-middle SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,2108.4,1876.1,2340.7,192500000
+Indonesia,Low-middle SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1573.8,1337.2,1810.4,275000000
+Indonesia,Low-middle SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,135.1,119.3,150.9,192500000
+Indonesia,Low-middle SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,83.9,71.4,96.5,275000000
+Indonesia,Low-middle SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,80163,72383,87943,192500000
+Indonesia,Low-middle SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,120120,108475,131764,275000000
+Indonesia,Low-middle SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,3222,2872,3572,192500000
+Indonesia,Low-middle SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,4677,4009,5346,275000000
+Indonesia,Low-middle SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,1179.6,1036.0,1323.3,192500000
+Indonesia,Low-middle SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,911.2,831.2,991.2,275000000
+Indonesia,Low-middle SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,71.2,63.1,79.4,192500000
+Indonesia,Low-middle SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,52.8,45.8,59.7,275000000
+Indonesia,Low-middle SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,52464,47818,57111,192500000
+Indonesia,Low-middle SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,70851,62266,79436,275000000
+Indonesia,Low-middle SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,1948,1761,2136,192500000
+Indonesia,Low-middle SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,2700,2410,2991,275000000
+Bangladesh,Low-middle SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,6068.8,5157.3,6980.4,119000000
+Bangladesh,Low-middle SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,4261.8,3587.7,4936.0,170000000
+Bangladesh,Low-middle SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,359.0,331.4,386.6,119000000
+Bangladesh,Low-middle SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,271.5,236.5,306.5,170000000
+Bangladesh,Low-middle SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,256370,220474,292265,119000000
+Bangladesh,Low-middle SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,349991,296399,403582,170000000
+Bangladesh,Low-middle SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,8859,7353,10364,119000000
+Bangladesh,Low-middle SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,12392,11215,13568,170000000
+Bangladesh,Low-middle SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,5287.4,4824.1,5750.7,119000000
+Bangladesh,Low-middle SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,3822.0,3279.5,4364.5,170000000
+Bangladesh,Low-middle SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,295.4,252.6,338.2,119000000
+Bangladesh,Low-middle SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,223.0,189.2,256.8,170000000
+Bangladesh,Low-middle SDI,1990,Stroke,DALYs,Age-standardized,Both,215281,183033,247528,119000000
+Bangladesh,Low-middle SDI,2021,Stroke,DALYs,Age-standardized,Both,315183,287935,342432,170000000
+Bangladesh,Low-middle SDI,1990,Stroke,Deaths,Age-standardized,Both,8345,7629,9061,119000000
+Bangladesh,Low-middle SDI,2021,Stroke,Deaths,Age-standardized,Both,9980,9205,10754,170000000
+Bangladesh,Low-middle SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,2056.4,1705.1,2407.6,119000000
+Bangladesh,Low-middle SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1677.1,1484.8,1869.4,170000000
+Bangladesh,Low-middle SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,125.1,107.1,143.2,119000000
+Bangladesh,Low-middle SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,91.3,78.7,103.9,170000000
+Bangladesh,Low-middle SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,91667,76997,106336,119000000
+Bangladesh,Low-middle SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,128797,111404,146189,170000000
+Bangladesh,Low-middle SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,3598,3046,4149,119000000
+Bangladesh,Low-middle SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,5116,4555,5677,170000000
+Bangladesh,Low-middle SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,1157.2,1011.9,1302.5,119000000
+Bangladesh,Low-middle SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,914.8,814.9,1014.6,170000000
+Bangladesh,Low-middle SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,75.7,69.3,82.2,119000000
+Bangladesh,Low-middle SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,49.2,40.8,57.6,170000000
+Bangladesh,Low-middle SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,45969,39270,52668,119000000
+Bangladesh,Low-middle SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,65052,57340,72764,170000000
+Bangladesh,Low-middle SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,1837,1650,2025,119000000
+Bangladesh,Low-middle SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,2317,1956,2678,170000000
+Nepal,Low SDI,1990,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,6322.2,5572.6,7071.7,21000000
+Nepal,Low SDI,2021,Ischemic heart disease,"DALYs per 100,000",Age-standardized,Both,4892.3,4167.7,5616.8,30000000
+Nepal,Low SDI,1990,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,393.1,331.0,455.2,21000000
+Nepal,Low SDI,2021,Ischemic heart disease,"Deaths per 100,000",Age-standardized,Both,323.1,296.0,350.1,30000000
+Nepal,Low SDI,1990,Ischemic heart disease,DALYs,Age-standardized,Both,278713,244858,312569,21000000
+Nepal,Low SDI,2021,Ischemic heart disease,DALYs,Age-standardized,Both,377692,326313,429070,30000000
+Nepal,Low SDI,1990,Ischemic heart disease,Deaths,Age-standardized,Both,10217,8582,11853,21000000
+Nepal,Low SDI,2021,Ischemic heart disease,Deaths,Age-standardized,Both,14847,13464,16231,30000000
+Nepal,Low SDI,1990,Stroke,"DALYs per 100,000",Age-standardized,Both,5811.6,5177.9,6445.2,21000000
+Nepal,Low SDI,2021,Stroke,"DALYs per 100,000",Age-standardized,Both,4582.3,3835.2,5329.4,30000000
+Nepal,Low SDI,1990,Stroke,"Deaths per 100,000",Age-standardized,Both,333.8,308.5,359.2,21000000
+Nepal,Low SDI,2021,Stroke,"Deaths per 100,000",Age-standardized,Both,240.7,199.9,281.6,30000000
+Nepal,Low SDI,1990,Stroke,DALYs,Age-standardized,Both,246361,215847,276874,21000000
+Nepal,Low SDI,2021,Stroke,DALYs,Age-standardized,Both,342840,291134,394546,30000000
+Nepal,Low SDI,1990,Stroke,Deaths,Age-standardized,Both,8531,7473,9590,21000000
+Nepal,Low SDI,2021,Stroke,Deaths,Age-standardized,Both,11677,9875,13478,30000000
+Nepal,Low SDI,1990,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,2412.8,2064.9,2760.6,21000000
+Nepal,Low SDI,2021,Hypertensive heart disease,"DALYs per 100,000",Age-standardized,Both,1769.9,1583.0,1956.8,30000000
+Nepal,Low SDI,1990,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,132.3,115.3,149.2,21000000
+Nepal,Low SDI,2021,Hypertensive heart disease,"Deaths per 100,000",Age-standardized,Both,100.2,88.4,112.0,30000000
+Nepal,Low SDI,1990,Hypertensive heart disease,DALYs,Age-standardized,Both,94829,81052,108606,21000000
+Nepal,Low SDI,2021,Hypertensive heart disease,DALYs,Age-standardized,Both,129549,116323,142775,30000000
+Nepal,Low SDI,1990,Hypertensive heart disease,Deaths,Age-standardized,Both,3607,3267,3947,21000000
+Nepal,Low SDI,2021,Hypertensive heart disease,Deaths,Age-standardized,Both,5284,4825,5744,30000000
+Nepal,Low SDI,1990,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,1228.6,1113.7,1343.5,21000000
+Nepal,Low SDI,2021,Rheumatic heart disease,"DALYs per 100,000",Age-standardized,Both,973.2,879.2,1067.3,30000000
+Nepal,Low SDI,1990,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,73.2,60.5,85.8,21000000
+Nepal,Low SDI,2021,Rheumatic heart disease,"Deaths per 100,000",Age-standardized,Both,59.4,51.8,66.9,30000000
+Nepal,Low SDI,1990,Rheumatic heart disease,DALYs,Age-standardized,Both,53993,48895,59091,21000000
+Nepal,Low SDI,2021,Rheumatic heart disease,DALYs,Age-standardized,Both,79246,71499,86992,30000000
+Nepal,Low SDI,1990,Rheumatic heart disease,Deaths,Age-standardized,Both,2069,1803,2335,21000000
+Nepal,Low SDI,2021,Rheumatic heart disease,Deaths,Age-standardized,Both,2967,2663,3271,30000000
